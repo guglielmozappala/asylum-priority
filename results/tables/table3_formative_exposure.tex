@@ -1,0 +1,16 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{4}{c}}
+\toprule
+            &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+            &\multicolumn{1}{c}{OLS}&\multicolumn{1}{c}{2SLS}&\multicolumn{1}{c}{OLS}&\multicolumn{1}{c}{2SLS}\\
+\midrule
+Log asylum applications, ages 16-24&      0.0020         &      0.0235\sym{**} &      0.0165\sym{**} &      0.0390\sym{**} \\
+            &    (0.0045)         &    (0.0096)         &    (0.0078)         &    (0.0180)         \\
+\midrule
+Mean outcome&       0.080         &       0.080         &       0.099         &       0.099         \\
+F-statistic &                     &      26.020         &                     &      46.347         \\
+Observations&      17,554         &      17,554         &      21,661         &      21,661         \\
+\bottomrule
+\end{tabular}
+}

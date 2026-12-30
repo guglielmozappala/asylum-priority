@@ -1,0 +1,16 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{4}{c}}
+\toprule
+            &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+            &\multicolumn{1}{c}{OLS}&\multicolumn{1}{c}{2SLS}&\multicolumn{1}{c}{OLS}&\multicolumn{1}{c}{2SLS}\\
+\midrule
+Log asylum applications&     -0.0015         &      0.0226\sym{**} &      0.0075         &      0.0431\sym{**} \\
+            &    (0.0038)         &    (0.0106)         &    (0.0065)         &    (0.0207)         \\
+\midrule
+Mean outcome&       0.068         &       0.068         &       0.106         &       0.106         \\
+F-statistic &                     &      14.434         &                     &      21.434         \\
+Observations&     106,614         &     106,614         &     130,068         &     130,068         \\
+\bottomrule
+\end{tabular}
+}

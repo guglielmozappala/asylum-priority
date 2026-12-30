@@ -1,0 +1,11 @@
+!/*
+
+# survey, gravity and UNHCR files: not redistributable or too large (see data/README.md)
+data/*.dta
+data/gdelt/
+data/gesis/
+
+*.log
+.DS_Store
+Rplots.pdf
+__pycache__/
